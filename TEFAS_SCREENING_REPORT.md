@@ -1,14 +1,14 @@
 # TEFAS DAILY MULTI-LANE QUANTITATIVE SCREEN — V2
 
-- Dataset latest date: **2026-12-09**
-- Source dataset generated timestamp (as supplied): **2026-12-09 21:35:57**
+- Dataset latest date: **2026-12-10**
+- Source dataset generated timestamp (as supplied): **2026-12-10 23:24:37**
 - Total funds in source dataset: **2090**
 - RETAIL_CANDIDATE: **628**
 - VERIFY_ELIGIBILITY: **1303**
 - EXCLUDE: **159**
-- Current retail funds with >= 80 observations before completeness filter: **605**
-- Quantitatively screenable retail funds after required-data filter: **602**
-- Combined multi-lane shortlist size: **45**
+- Current retail funds with >= 80 observations before completeness filter: **606**
+- Quantitatively screenable retail funds after required-data filter: **603**
+- Combined multi-lane shortlist size: **44**
 
 ## IMPORTANT
 
@@ -30,61 +30,61 @@ Defensive scores are NOT a claim that a fund beats the user's deposit. The depos
 
 |#|Kod|Fon|Tema|Skor|5G|20G|60G|126G|252G|Vol 20G|Max DD 60G|Ana Pozisyon|Tactical Bucket|
 |---:|---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---|---|
-|1|ADE|AK PORTFÖY MUTLAK GETİRİ HEDEFLİ DEĞİŞKEN FON|Değişken|91.67|2.46%|6.60%|12.16%|17.67%|28.07%|4.68%|-1.36%|TR Hisse %55.4|TREND_CONTINUATION|
-|2|ARL|AK PORTFÖY BİRİNCİ FON SEPETİ FONU|Fon Sepeti|90.43|1.73%|5.50%|12.84%|18.88%|39.44%|4.54%|-0.38%|Yatırım Fonu %77.1|TREND_CONTINUATION|
-|3|ARM|AK PORTFÖY İKİNCİ FON SEPETİ FONU|Fon Sepeti|89.46|1.57%|5.31%|11.79%|15.38%|34.44%|4.77%|-0.53%|Yatırım Fonu %76.9|TREND_CONTINUATION|
-|4|NJY|NUROL PORTFÖY BİRİNCİ KATILIM FONU|Katılım|86.96|0.71%|2.77%|8.40%|19.56%|44.42%|1.01%|0.00%|ETF %9.6|TREND_CONTINUATION|
-|5|ODV|AK PORTFÖY ÜÇÜNCÜ FON SEPETİ FONU|Fon Sepeti|86.67|1.34%|5.22%|10.02%|10.87%|27.46%|5.19%|-1.09%|Yatırım Fonu %79.8|TREND_CONTINUATION|
-|6|GBL|AZİMUT PYŞ KISA VADELİ BORÇLANMA ARAÇLARI FONU|Borçlanma Araçları|86.30|0.68%|2.82%|7.60%|18.73%|43.73%|1.39%|-0.50%|Özel Sektör Borçlanma %25.2|TREND_CONTINUATION|
-|7|OKT|OYAK PORTFÖY BİRİNCİ BORÇLANMA ARAÇLARI FONU|Borçlanma Araçları|86.18|0.72%|2.81%|8.65%|19.84%|44.80%|1.29%|0.00%|Özel Sektör Borçlanma %28.7|TREND_CONTINUATION|
-|8|DNF|A1 CAPİTAL PORTFÖY DİNAMİK FON SEPETİ FONU|Fon Sepeti|85.30|0.87%|3.39%|7.94%|25.25%|49.10%|3.03%|-0.10%|Yatırım Fonu %99.8|TREND_CONTINUATION|
-|9|TFU|İŞ PORTFÖY TÜFEYE ENDEKSLİ BORÇLANMA ARAÇLARI (TL) FONU|Borçlanma Araçları|84.56|0.70%|2.44%|6.29%|14.13%|37.19%|1.13%|-0.67%|DİBS %81.4|TREND_CONTINUATION|
-|10|FNO|QNB PORTFÖY BİRİNCİ DEĞİŞKEN FON|Değişken|82.90|0.78%|1.75%|2.62%|10.89%|23.77%|6.79%|-2.99%|DİBS %26.1|TREND_CONTINUATION|
+|1|ADE|AK PORTFÖY MUTLAK GETİRİ HEDEFLİ DEĞİŞKEN FON|Değişken|93.00|2.45%|6.06%|12.91%|16.92%|27.44%|5.02%|-1.36%|TR Hisse %57.1|EARLY_MOMENTUM + TREND_CONTINUATION|
+|2|ARL|AK PORTFÖY BİRİNCİ FON SEPETİ FONU|Fon Sepeti|90.19|1.49%|5.32%|12.77%|18.16%|38.79%|4.73%|-0.38%|Yatırım Fonu %74.8|EARLY_MOMENTUM + TREND_CONTINUATION|
+|3|ARM|AK PORTFÖY İKİNCİ FON SEPETİ FONU|Fon Sepeti|89.74|1.50%|5.27%|12.24%|14.55%|33.71%|4.81%|-0.53%|Yatırım Fonu %78.7|EARLY_MOMENTUM + TREND_CONTINUATION|
+|4|ODV|AK PORTFÖY ÜÇÜNCÜ FON SEPETİ FONU|Fon Sepeti|89.66|1.55%|5.35%|11.04%|10.14%|26.73%|5.11%|-1.09%|Yatırım Fonu %80.6|TREND_CONTINUATION|
+|5|NJY|NUROL PORTFÖY BİRİNCİ KATILIM FONU|Katılım|86.61|0.71%|2.78%|8.41%|19.36%|44.35%|1.01%|0.00%|ETF %9.6|TREND_CONTINUATION|
+|6|GBL|AZİMUT PYŞ KISA VADELİ BORÇLANMA ARAÇLARI FONU|Borçlanma Araçları|86.58|0.71%|2.83%|7.62%|18.45%|43.72%|1.39%|-0.50%|Özel Sektör Borçlanma %25.1|TREND_CONTINUATION|
+|7|IBK|İŞ PORTFÖY ÜÇÜNCÜ KISA VADELİ BORÇLANMA ARAÇLARI (TL) FONU|Borçlanma Araçları|86.12|0.72%|2.69%|7.18%|18.12%|43.24%|1.27%|-1.20%|Özel Sektör Borçlanma %31.4|TREND_CONTINUATION|
+|8|TPF|TACİRLER PORTFÖY BORÇLANMA ARAÇLARI FONU|Borçlanma Araçları|86.06|0.88%|2.04%|3.84%|13.11%|38.65%|1.88%|-2.68%|DİBS %50.0|TREND_CONTINUATION|
+|9|FNO|QNB PORTFÖY BİRİNCİ DEĞİŞKEN FON|Değişken|85.03|0.82%|2.53%|3.54%|10.63%|24.04%|6.31%|-2.99%|DİBS %25.3|TREND_CONTINUATION|
+|10|DNF|A1 CAPİTAL PORTFÖY DİNAMİK FON SEPETİ FONU|Fon Sepeti|84.95|0.86%|3.39%|7.95%|23.58%|48.47%|3.03%|-0.10%|Yatırım Fonu %99.8|TREND_CONTINUATION|
 
 ## CORE — TOP CANDIDATES
 
 |#|Kod|Fon|Tema|Skor|5G|20G|60G|126G|252G|Vol 20G|Max DD 60G|Ana Pozisyon|Tactical Bucket|
 |---:|---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---|---|
-|1|HPV|ZİRAAT PORTFÖY HALKBANK KISA VADELİ KİRA SERTİFİKALARI KATILIM (TL) FONU|Bankacılık / Finans|96.45|0.66%|2.64%|8.34%|19.33%|42.65%|1.12%|0.00%|Özel Sektör Borçlanma %0.0||
-|2|ZPK|ZİRAAT PORTFÖY KISA VADELİ KİRA SERTİFİKASI KATILIM (TL) FONU|Katılım|96.20|0.67%|2.62%|8.32%|19.31%|42.60%|1.11%|0.00%|Özel Sektör Borçlanma %0.0||
-|3|RBV|ALBARAKA PORTFÖY KISA VADELİ KİRA SERTİFİKALARI KATILIM (TL) FONU|Katılım|95.64|0.68%|2.60%|8.29%|19.30%|42.69%|1.22%|0.00%|Özel Sektör Borçlanma %0.0||
-|4|AVT|AK PORTFÖY KISA VADELİ BORÇLANMA ARAÇLARI (TL) FONU|Borçlanma Araçları|95.20|0.76%|2.46%|8.13%|19.48%|44.13%|1.31%|-0.07%|DİBS %43.1||
-|5|KTV|KUVEYT TÜRK PORTFÖY KISA VADELİ KİRA SERTİFİKALARI KATILIM (TL) FONU|Katılım|95.19|0.65%|2.61%|8.21%|18.88%|41.74%|1.22%|0.00%|Özel Sektör Borçlanma %0.0||
-|6|GYL|INVEO PORTFÖY KISA VADELİ BORÇLANMA ARAÇLARI (TL) FONU|Borçlanma Araçları|94.55|0.72%|2.74%|8.45%|19.74%|43.81%|1.30%|0.00%|Özel Sektör Borçlanma %24.7||
-|7|VFK|ZİRAAT PORTFÖY İKİNCİ KISA VADELİ KİRA SERTİFİKALARI KATILIM (TL) FONU|Katılım|94.45|0.66%|2.63%|8.15%|19.14%|42.47%|1.15%|0.00%|Özel Sektör Borçlanma %0.0||
-|8|OSL|OSMANLI PORTFÖY KISA VADELİ BORÇLANMA ARAÇLARI (TL) FONU|Borçlanma Araçları|94.03|0.73%|2.38%|8.11%|19.44%|44.14%|1.19%|-0.01%|DİBS %40.9||
-|9|HKV|ZİRAAT PORTFÖY HALKBANK KISA VADELİ BORÇLANMA ARAÇLARI (TL) FONU|Bankacılık / Finans|93.99|0.74%|2.13%|7.69%|18.95%|42.77%|1.34%|-0.07%|DİBS %52.9||
-|10|TSI|İŞ PORTFÖY MAKSİMUM HESAP KISA VADELİ BORÇLANMA ARAÇLARI (TL) FONU|Borçlanma Araçları|93.93|0.68%|2.13%|7.61%|18.75%|41.77%|1.28%|-0.04%|DİBS %44.4||
+|1|HPV|ZİRAAT PORTFÖY HALKBANK KISA VADELİ KİRA SERTİFİKALARI KATILIM (TL) FONU|Bankacılık / Finans|96.45|0.66%|2.63%|8.33%|19.08%|42.63%|1.12%|0.00%|Özel Sektör Borçlanma %0.0||
+|2|ZPK|ZİRAAT PORTFÖY KISA VADELİ KİRA SERTİFİKASI KATILIM (TL) FONU|Katılım|96.08|0.67%|2.62%|8.31%|19.05%|42.58%|1.11%|0.00%|Özel Sektör Borçlanma %0.0||
+|3|RBV|ALBARAKA PORTFÖY KISA VADELİ KİRA SERTİFİKALARI KATILIM (TL) FONU|Katılım|95.59|0.68%|2.60%|8.29%|19.06%|42.69%|1.22%|0.00%|Özel Sektör Borçlanma %0.0||
+|4|KTV|KUVEYT TÜRK PORTFÖY KISA VADELİ KİRA SERTİFİKALARI KATILIM (TL) FONU|Katılım|95.11|0.65%|2.61%|8.21%|18.63%|41.72%|1.22%|0.00%|Özel Sektör Borçlanma %0.0||
+|5|AVT|AK PORTFÖY KISA VADELİ BORÇLANMA ARAÇLARI (TL) FONU|Borçlanma Araçları|94.92|0.74%|2.45%|8.15%|19.15%|44.08%|1.32%|-0.07%|DİBS %42.9||
+|6|GYL|INVEO PORTFÖY KISA VADELİ BORÇLANMA ARAÇLARI (TL) FONU|Borçlanma Araçları|94.43|0.71%|2.74%|8.45%|19.48%|43.80%|1.30%|0.00%|Özel Sektör Borçlanma %26.3||
+|7|VFK|ZİRAAT PORTFÖY İKİNCİ KISA VADELİ KİRA SERTİFİKALARI KATILIM (TL) FONU|Katılım|94.40|0.66%|2.64%|8.15%|18.89%|42.46%|1.15%|0.00%|Özel Sektör Borçlanma %0.0||
+|8|OSL|OSMANLI PORTFÖY KISA VADELİ BORÇLANMA ARAÇLARI (TL) FONU|Borçlanma Araçları|94.08|0.71%|2.40%|8.17%|19.17%|44.15%|1.19%|-0.01%|DİBS %39.9||
+|9|HKV|ZİRAAT PORTFÖY HALKBANK KISA VADELİ BORÇLANMA ARAÇLARI (TL) FONU|Bankacılık / Finans|93.88|0.69%|2.10%|7.75%|18.63%|42.78%|1.34%|-0.07%|DİBS %52.1||
+|10|TSI|İŞ PORTFÖY MAKSİMUM HESAP KISA VADELİ BORÇLANMA ARAÇLARI (TL) FONU|Borçlanma Araçları|93.79|0.68%|2.10%|7.65%|18.48%|41.79%|1.28%|-0.04%|DİBS %44.5||
 
 ## DIVERSIFICATION — TOP CANDIDATES
 
 |#|Kod|Fon|Tema|Skor|5G|20G|60G|126G|252G|Vol 20G|Max DD 60G|Ana Pozisyon|Tactical Bucket|
 |---:|---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---|---|
-|1|GZG|GARANTİ PORTFÖY SAĞLIK VE GENETİK TEKNOLOJİLERİ DEĞİŞKEN FON|Teknoloji|84.08|0.43%|-0.15%|4.01%|24.33%|43.72%|12.04%|-5.19%|Yabancı Hisse %66.1||
-|2|ECV|GLOBAL MD PORTFÖY KISA VADELİ BORÇLANMA ARAÇLARI (TL) FONU|Borçlanma Araçları|83.13|0.53%|1.91%|7.30%|18.22%|40.63%|1.16%|-0.07%|DİBS %57.5||
-|3|AFS|AK PORTFÖY SAĞLIK SEKTÖRÜ YABANCI HİSSE SENEDİ FONU|Sağlık|82.11|1.30%|0.27%|15.13%|32.32%|37.58%|18.50%|-6.61%|Yabancı Hisse %87.2||
-|4|TCF|TEB PORTFÖY ÜÇÜNCÜ FON SEPETİ FONU|Fon Sepeti|80.64|0.66%|2.00%|6.81%|17.77%|41.89%|1.33%|-0.13%|Yatırım Fonu %79.2||
-|5|AFV|AK PORTFÖY AVRUPA YABANCI HİSSE SENEDİ FONU|Yabancı Varlıklar|78.06|1.33%|-2.77%|1.13%|9.12%|25.96%|12.85%|-6.67%|Yabancı Hisse %98.6||
-|6|ARL|AK PORTFÖY BİRİNCİ FON SEPETİ FONU|Fon Sepeti|77.91|1.73%|5.50%|12.84%|18.88%|39.44%|4.54%|-0.38%|Yatırım Fonu %77.1|TREND_CONTINUATION|
-|7|IKL|İŞ PORTFÖY SAĞLIK ŞİRKETLERİ KARMA FON|Sağlık|77.83|0.72%|0.19%|10.21%|21.94%|33.46%|11.55%|-3.96%|Yabancı Hisse %67.1||
-|8|GZP|GARANTİ PORTFÖY BİRİNCİ FON SEPETİ FONU|Fon Sepeti|77.23|0.51%|-0.75%|-0.79%|7.71%|26.13%|5.78%|-2.70%|Yatırım Fonu %71.3||
-|9|GPI|GARANTİ PORTFÖY İKİNCİ DEĞİŞKEN FON|Değişken|77.13|0.42%|-0.49%|-0.34%|8.30%|27.93%|5.72%|-2.66%|DİBS %27.8||
-|10|OVD|QNB PORTFÖY EMTİA FON SEPETİ FONU|Fon Sepeti|76.99|0.30%|-2.23%|-7.71%|6.66%|31.28%|15.77%|-11.36%|Yabancı Hisse %78.9||
+|1|GZG|GARANTİ PORTFÖY SAĞLIK VE GENETİK TEKNOLOJİLERİ DEĞİŞKEN FON|Teknoloji|84.21|0.37%|0.23%|5.70%|23.15%|44.63%|12.16%|-5.19%|Yabancı Hisse %65.9||
+|2|ECV|GLOBAL MD PORTFÖY KISA VADELİ BORÇLANMA ARAÇLARI (TL) FONU|Borçlanma Araçları|83.08|0.59%|1.93%|7.36%|17.91%|40.66%|1.16%|-0.07%|DİBS %56.3||
+|3|AFS|AK PORTFÖY SAĞLIK SEKTÖRÜ YABANCI HİSSE SENEDİ FONU|Sağlık|82.13|1.01%|0.18%|15.43%|31.81%|37.91%|18.52%|-6.61%|Yabancı Hisse %87.6||
+|4|ARL|AK PORTFÖY BİRİNCİ FON SEPETİ FONU|Fon Sepeti|81.41|1.49%|5.32%|12.77%|18.16%|38.79%|4.73%|-0.38%|Yatırım Fonu %74.8|EARLY_MOMENTUM + TREND_CONTINUATION|
+|5|TCF|TEB PORTFÖY ÜÇÜNCÜ FON SEPETİ FONU|Fon Sepeti|80.50|0.66%|1.98%|6.89%|17.42%|41.84%|1.33%|-0.13%|Yatırım Fonu %80.1||
+|6|ARM|AK PORTFÖY İKİNCİ FON SEPETİ FONU|Fon Sepeti|79.40|1.50%|5.27%|12.24%|14.55%|33.71%|4.81%|-0.53%|Yatırım Fonu %78.7|EARLY_MOMENTUM + TREND_CONTINUATION|
+|7|IKL|İŞ PORTFÖY SAĞLIK ŞİRKETLERİ KARMA FON|Sağlık|77.54|1.15%|0.74%|10.89%|21.43%|33.66%|11.43%|-3.96%|Yabancı Hisse %67.0||
+|8|AFV|AK PORTFÖY AVRUPA YABANCI HİSSE SENEDİ FONU|Yabancı Varlıklar|77.54|0.83%|-2.04%|1.65%|7.18%|26.03%|12.55%|-6.67%|Yabancı Hisse %98.6||
+|9|GZP|GARANTİ PORTFÖY BİRİNCİ FON SEPETİ FONU|Fon Sepeti|77.20|0.57%|-0.93%|-0.26%|6.93%|26.09%|5.67%|-2.70%|Yatırım Fonu %71.4||
+|10|OVD|QNB PORTFÖY EMTİA FON SEPETİ FONU|Fon Sepeti|77.19|-1.13%|-2.92%|-7.42%|6.85%|31.73%|15.38%|-11.36%|Yabancı Hisse %76.4||
 
 ## DEFENSIVE — TOP CANDIDATES
 
 |#|Kod|Fon|Tema|Skor|5G|20G|60G|126G|252G|Vol 20G|Max DD 60G|Ana Pozisyon|Tactical Bucket|
 |---:|---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---|---|
-|1|HPV|ZİRAAT PORTFÖY HALKBANK KISA VADELİ KİRA SERTİFİKALARI KATILIM (TL) FONU|Bankacılık / Finans|96.91|0.66%|2.64%|8.34%|19.33%|42.65%|1.12%|0.00%|Özel Sektör Borçlanma %0.0||
-|2|ZPK|ZİRAAT PORTFÖY KISA VADELİ KİRA SERTİFİKASI KATILIM (TL) FONU|Katılım|96.76|0.67%|2.62%|8.32%|19.31%|42.60%|1.11%|0.00%|Özel Sektör Borçlanma %0.0||
-|3|RBV|ALBARAKA PORTFÖY KISA VADELİ KİRA SERTİFİKALARI KATILIM (TL) FONU|Katılım|95.82|0.68%|2.60%|8.29%|19.30%|42.69%|1.22%|0.00%|Özel Sektör Borçlanma %0.0||
-|4|KTV|KUVEYT TÜRK PORTFÖY KISA VADELİ KİRA SERTİFİKALARI KATILIM (TL) FONU|Katılım|95.82|0.65%|2.61%|8.21%|18.88%|41.74%|1.22%|0.00%|Özel Sektör Borçlanma %0.0||
-|5|VFK|ZİRAAT PORTFÖY İKİNCİ KISA VADELİ KİRA SERTİFİKALARI KATILIM (TL) FONU|Katılım|95.10|0.66%|2.63%|8.15%|19.14%|42.47%|1.15%|0.00%|Özel Sektör Borçlanma %0.0||
-|6|ZPG|ZİRAAT PORTFÖY KİRA SERTİFİKALARI (SUKUK) KATILIM FONU|Katılım|94.50|0.61%|2.53%|8.13%|18.43%|40.70%|1.12%|0.00%|Özel Sektör Borçlanma %0.0||
-|7|TSI|İŞ PORTFÖY MAKSİMUM HESAP KISA VADELİ BORÇLANMA ARAÇLARI (TL) FONU|Borçlanma Araçları|94.19|0.68%|2.13%|7.61%|18.75%|41.77%|1.28%|-0.04%|DİBS %44.4||
-|8|AVT|AK PORTFÖY KISA VADELİ BORÇLANMA ARAÇLARI (TL) FONU|Borçlanma Araçları|94.13|0.76%|2.46%|8.13%|19.48%|44.13%|1.31%|-0.07%|DİBS %43.1||
-|9|TNK|TEB PORTFÖY KISA VADELİ BORÇLANMA ARAÇLARI (TL) FONU|Borçlanma Araçları|93.88|0.68%|2.14%|7.55%|18.57%|41.38%|1.26%|-0.06%|DİBS %55.8||
-|10|GYL|INVEO PORTFÖY KISA VADELİ BORÇLANMA ARAÇLARI (TL) FONU|Borçlanma Araçları|93.75|0.72%|2.74%|8.45%|19.74%|43.81%|1.30%|0.00%|Özel Sektör Borçlanma %24.7||
+|1|HPV|ZİRAAT PORTFÖY HALKBANK KISA VADELİ KİRA SERTİFİKALARI KATILIM (TL) FONU|Bankacılık / Finans|96.88|0.66%|2.63%|8.33%|19.08%|42.63%|1.12%|0.00%|Özel Sektör Borçlanma %0.0||
+|2|ZPK|ZİRAAT PORTFÖY KISA VADELİ KİRA SERTİFİKASI KATILIM (TL) FONU|Katılım|96.67|0.67%|2.62%|8.31%|19.05%|42.58%|1.11%|0.00%|Özel Sektör Borçlanma %0.0||
+|3|RBV|ALBARAKA PORTFÖY KISA VADELİ KİRA SERTİFİKALARI KATILIM (TL) FONU|Katılım|95.77|0.68%|2.60%|8.29%|19.06%|42.69%|1.22%|0.00%|Özel Sektör Borçlanma %0.0||
+|4|KTV|KUVEYT TÜRK PORTFÖY KISA VADELİ KİRA SERTİFİKALARI KATILIM (TL) FONU|Katılım|95.75|0.65%|2.61%|8.21%|18.63%|41.72%|1.22%|0.00%|Özel Sektör Borçlanma %0.0||
+|5|VFK|ZİRAAT PORTFÖY İKİNCİ KISA VADELİ KİRA SERTİFİKALARI KATILIM (TL) FONU|Katılım|95.05|0.66%|2.64%|8.15%|18.89%|42.46%|1.15%|0.00%|Özel Sektör Borçlanma %0.0||
+|6|ZPG|ZİRAAT PORTFÖY KİRA SERTİFİKALARI (SUKUK) KATILIM FONU|Katılım|94.48|0.61%|2.53%|8.12%|18.19%|40.67%|1.12%|0.00%|Özel Sektör Borçlanma %0.0||
+|7|TSI|İŞ PORTFÖY MAKSİMUM HESAP KISA VADELİ BORÇLANMA ARAÇLARI (TL) FONU|Borçlanma Araçları|93.98|0.68%|2.10%|7.65%|18.48%|41.79%|1.28%|-0.04%|DİBS %44.5||
+|8|AVT|AK PORTFÖY KISA VADELİ BORÇLANMA ARAÇLARI (TL) FONU|Borçlanma Araçları|93.85|0.74%|2.45%|8.15%|19.15%|44.08%|1.32%|-0.07%|DİBS %42.9||
+|9|TNK|TEB PORTFÖY KISA VADELİ BORÇLANMA ARAÇLARI (TL) FONU|Borçlanma Araçları|93.73|0.67%|2.16%|7.60%|18.27%|41.41%|1.26%|-0.06%|DİBS %56.8||
+|10|OSL|OSMANLI PORTFÖY KISA VADELİ BORÇLANMA ARAÇLARI (TL) FONU|Borçlanma Araçları|93.65|0.71%|2.40%|8.17%|19.17%|44.15%|1.19%|-0.01%|DİBS %39.9||
 
 ## CLAUDE RESEARCH INSTRUCTION
 

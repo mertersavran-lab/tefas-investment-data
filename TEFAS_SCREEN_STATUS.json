@@ -1,16 +1,16 @@
 {
   "success": true,
   "screen_version": "V2_MULTI_LANE",
-  "dataset_latest_date": "2026-12-09",
-  "source_generated_at_local": "2026-12-09 21:35:57",
+  "dataset_latest_date": "2026-12-10",
+  "source_generated_at_local": "2026-12-10 23:24:37",
   "source_fund_count": 2090,
   "classification_counts": {
     "RETAIL_CANDIDATE": 628,
     "VERIFY_ELIGIBILITY": 1303,
     "EXCLUDE": 159
   },
-  "screenable_retail_count": 602,
-  "shortlist_count": 45,
+  "screenable_retail_count": 603,
+  "shortlist_count": 44,
   "lane_top_n": 15,
   "lane_counts": {
     "TACTICAL": 15,
