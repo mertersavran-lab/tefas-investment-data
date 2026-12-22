@@ -1,8 +1,8 @@
 {
   "success": true,
   "screen_version": "V2_MULTI_LANE",
-  "dataset_latest_date": "2026-12-21",
-  "source_generated_at_local": "2026-12-21 16:03:22",
+  "dataset_latest_date": "2026-12-22",
+  "source_generated_at_local": "2026-12-22 14:31:26",
   "source_fund_count": 2090,
   "classification_counts": {
     "RETAIL_CANDIDATE": 628,
