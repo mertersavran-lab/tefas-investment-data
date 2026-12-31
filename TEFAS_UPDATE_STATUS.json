@@ -1,10 +1,10 @@
 {
-  "started_at": "2026-12-30T14:39:35.147932",
+  "started_at": "2026-12-31T14:50:52.495774",
   "success": true,
   "output_file": "/home/runner/work/tefas-investment-data/tefas-investment-data/TEFAS_DAILY_DATA.csv",
-  "finished_at": "2026-12-30T14:39:47.689081",
-  "dataset_latest_date": "2026-12-30",
+  "finished_at": "2026-12-31T14:51:04.306883",
+  "dataset_latest_date": "2026-12-31",
   "fund_count": 2091,
-  "breakdown_date": "2026-12-30",
+  "breakdown_date": "2026-12-31",
   "message": "TEFAS_DAILY_DATA.csv başarıyla güncellendi."
 }
