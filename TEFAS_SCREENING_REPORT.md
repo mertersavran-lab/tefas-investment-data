@@ -1,7 +1,7 @@
 # TEFAS DAILY MULTI-LANE QUANTITATIVE SCREEN — V2
 
 - Dataset latest date: **2026-12-31**
-- Source dataset generated timestamp (as supplied): **2026-12-31 14:51:04**
+- Source dataset generated timestamp (as supplied): **2027-01-01 15:18:57**
 - Total funds in source dataset: **2091**
 - RETAIL_CANDIDATE: **629**
 - VERIFY_ELIGIBILITY: **1303**
